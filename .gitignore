@@ -63,3 +63,7 @@ vendor/bundle/
 
 # Trunk web bundle output (see docs/WEB.md)
 dist/
+
+# SCIP index (generated on demand by `just scip`; never committed)
+index.scip
+.scip/
